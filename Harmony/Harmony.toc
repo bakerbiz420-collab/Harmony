@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Harmony
+## Notes: Coordinate overlapping addon helpers with review, profiles and undo.
+## Version: 0.3.1
+## IconTexture: Interface\AddOns\Harmony\Media\Harmony
+## SavedVariables: HarmonyDB
+## SavedVariablesPerCharacter: HarmonyCharDB
+## OptionalDeps: OneForAll, Polestar, Polestar_Options
+Core.lua
+Addons.lua
+UI.lua
